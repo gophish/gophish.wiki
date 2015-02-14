@@ -10,7 +10,7 @@ Congrats! You're ready to create your first campaign. Campaigns need 3 things to
 
 The power of gophish lies in the flexibility and usability in creating these items. Let's take a look at this power by showing how to create a campaign from scratch, building a re-usable template and group.
 
-##### Step 1: Choosing Users
+##### Step 1: Choosing Users & Creating Groups
 
 ##### Step 2: Creating an Email Template
 
