@@ -25,4 +25,4 @@ The last step is to create and launch the campaign. After the campaign has been 
 #### Viewing Results
 
 #### Advanced Usage
-The gophish web UI is built around its rich, powerful JSON API. For more information about the API endpoints and usage, refer to the documentation at ```your_site/api``` or the (API Documentation)[API-Documentation) wiki page.
+The gophish web UI is built around its rich, powerful JSON API. For more information about the API endpoints and usage, refer to the documentation at ```your_site/api``` or the [API Documentation](API-Documentation) wiki page.
