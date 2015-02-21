@@ -6,6 +6,13 @@ Gophish is a powerful, easy-to-use, open-source phishing toolkit meant to help p
 
 #### Table of Contents
 
-##### Installing Gophish
-##### Creating Your First Campaign
-##### Advance Usage & API Documentation
+##### [Installing Gophish](/Installation)
+##### [Getting Started](/Getting-Started)
+##### Documentation
+* Changing User Settings
+* Creating Groups
+* Creating Templates
+* Creating Landing Pages
+* Creating Campaigns
+
+##### [Advanced Usage & API Documentation](API-Documentation)
