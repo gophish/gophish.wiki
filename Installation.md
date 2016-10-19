@@ -1,22 +1,55 @@
-#Windows systems:
+## Installation
+### Installing Gophish Using Pre-Built Binaries
 
-To install Gophish, you need to download: 
+Gophish is provided as a pre-built binary for most operating systems. With this being the case, installation is as simple as downloading the ZIP file containing the binary that is built for your OS and extracting the contents.
 
-[Download Gophish] (https://github.com/gophish/gophish/releases/latest)
+### Installing Gophish from Source
 
-Once done, you have to unzip the ZIP file.
+One of the major benefits of having written gophish in the Go programming language is that it is extremely simple to build from source. All you will need is the Go language and a C compiler (such as gcc).
 
-[Decompress zip file] (https: //github.com/SwitHak/gophish/blob/master/2016-04-06_180138.png)
+To install gophish, simply run `go get github.com/gophish/gophish`. This downloads gophish into your `$GOPATH`.
+Next, navigate to `$GOPATH/src/github.com/gophish/gophish` and run the command `go build`. This builds a gophish binary in the current directory.
 
-Then, go to the folder where you extracted the zip file and run as Administrator binary named "gophish".
+### Understanding the config.json
+There are some settings that are configurable via a file called config.json, located in the gophish root directory. Here are some of the options that you can set to your preferences:
 
-[Execute Gophish binay] (https://github.com/SwitHak/gophish/blob/master/2016-04-06_175157.png)
+|Key                       | Value (Default) | Description                     |
+|--------------------------|-----------------|---------------------------------|
+|admin_server.listen_url   | 127.0.0.1:3333  | IP/Port of gophish admin server |
+|admin_server.use_tls      | false           | Use TLS for admin server?       |
+|admin_server.cert_path    | example.crt     | Path to SSL Cert                |
+|admin_server.key_path     | example.key     | Path to SSL Private Key         |
 
-Finally, you should see a command prompt with the following lines:
+### Creating SSL Certificate and Private Keys
 
-[Verify The Good execution] (https://github.com/SwitHak/gophish/blob/master/2016-04-06_175230.png)
+It’s a good idea to have the admin server available over HTTPS. While automatic SSL cert/key generation will be included in a later release, for now let’s take a look at how we can leverage openssl to generate our cert and key for use with gophish (this assumes you already have openssl installed!)
 
-> /! \ If this does not work, go check your Firewall Rules /! \
+We can start the certificate and key generation process with the following command:
+```
+openssl req -newkey rsa:2048 -nodes -keyout gophish.key -x509 -days 365 -out gophish.crt
+```
+Then, all we have to do is answer the CSR process that asks for details such as country, state, etc. Since this is a local self-signed cert, these won’t matter too much to us.
 
-Others:
-Coming soon ...
+This creates two files, gophish.key and gophish.crt. After moving these files into the gophish root directory (in the same folder as config.json), we can have the following in our config.json file:
+```
+	"admin_server" : {
+		"listen_url" : "127.0.0.1:3333",
+		"use_tls" : true,
+		"cert_path" : "gophish.crt",
+		"key_path" : "gophish.key"
+	}
+```
+Now when we launch gophish, you’ll connect to the admin server over HTTPS and accept the self-signed certificate warning.
+
+### Running Gophish
+Now that you have gophish installed, you’re ready to run the software. To launch gophish, simply open a command shell and navigate to the directory the gophish binary is located.
+
+Then, execute the gophish binary. You will see some informational output showing both the admin and phishing web servers starting up, as well as the database being created. This output will tell you the port numbers you can use to connect to the web interfaces.
+
+```
+gophish@gophish.dev:~/src/github.com/gophish/gophish$ ./gophish
+ 2016/01/10 23:13:42 worker.go:34: Background Worker Started Successfully - Waiting for Campaigns
+ 2016/01/10 23:13:42 models.go:64: Database not found... creating db at gophish.db
+ 2016/01/10 23:13:42 gophish.go:49: Admin server started at http://127.0.0.1:3333
+ 2016/01/10 23:13:42 gophish.go:51: Phishing server started at http://0.0.0.0:80
+```
