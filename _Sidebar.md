@@ -1,6 +1,6 @@
 # Contents
 
-##### [Home]()
+##### [Home](-)
 ##### [License](https://github.com/gophish/gophish#license)
 ##### [What is Gophish?](What-is-Gophish%3F)
 ##### [Installing Gophish](Installation)
