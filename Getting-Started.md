@@ -1,28 +1,13 @@
-#### Installing & Running Gophish
+### Running Gophish
 
-For installation instructions, please refer to the [Installation](Installation) page.
+Now that you have gophish installed, you’re ready to run the software. To launch gophish, simply open a command shell and navigate to the directory the gophish binary is located.
 
-#### Your First Campaign
-Congrats! Now that you have gophish up and running, you're ready to create your first campaign. Campaigns need 3 things to be executed:
+Then, execute the gophish binary. You will see some informational output showing both the admin and phishing web servers starting up, as well as the database being created. This output will tell you the port numbers you can use to connect to the web interfaces.
 
-* At least one ```Group``` created
-* A ```Template``` created
-* *Optional* - A ```Landing Page```
-* ```Campaign``` Options
-
-The power of gophish lies in the flexibility and usability in creating these items. Let's take a look at this power by showing how to create a campaign from scratch, building a re-usable template and group.
-
-##### Step 1: [Choosing Users & Creating Groups](Creating-Groups)
-
-##### Step 2: [Creating an Email Template](Creating-Templates)
-
-##### Step 3 (Optional): [Creating a Landing Page](Creating-Landing-Pages)
-If you want users to click and link in the email and be taken to a landing page, you can create a Landing Page. Otherwise, you can have users visit a pre-built training page by specifying this when creating a campaign.
-
-##### Step 4: [Creating & Launching the Campaign](Creating-Campaigns)
-The last step is to create and launch the campaign. After the campaign has been launched, you can view the results (see below).
-
-#### Viewing Results
-
-#### Advanced Usage
-The gophish web UI is built around its rich, powerful JSON API. For more information about the API endpoints and usage, refer to the documentation at ```your_site/api``` or the [API Documentation](API-Documentation) wiki page.
+```
+gophish@gophish.dev:~/src/github.com/gophish/gophish$ ./gophish
+ 2016/01/10 23:13:42 worker.go:34: Background Worker Started Successfully - Waiting for Campaigns
+ 2016/01/10 23:13:42 models.go:64: Database not found... creating db at gophish.db
+ 2016/01/10 23:13:42 gophish.go:49: Admin server started at http://127.0.0.1:3333
+ 2016/01/10 23:13:42 gophish.go:51: Phishing server started at http://0.0.0.0:80
+```
