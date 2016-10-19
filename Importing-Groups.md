@@ -18,4 +18,12 @@ The CSV format gophish expects has the following header values:
 * Last Name
 * Email
 * Position
+
 So, the CSV for Morning Catch would look like the following:
+
+```
+First Name, Last Name, Position, Email, Company
+Richard,Bourne,CEO,rbourne@morningcatch.ph,Morning Catch
+Boyd,Jenius,Systems Administrator,bjenius@morningcatch.ph,Morning Catch
+Haiti,Moreo,Sales & Marketing,hmoreo@morningcatch.ph,Morning Catch
+```
