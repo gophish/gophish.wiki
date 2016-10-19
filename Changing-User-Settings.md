@@ -1,12 +1,12 @@
-#### Registering a New User
+### Registering a New User
 By navigating to ```your_site/register``` you can register a new user:
 
 ![Gophish Register Screenshot](https://i.imgur.com/1Mh1mCo.png)
 
-#### Logging in
+### Logging in
 When you first launch gophish, you will be asked to login. The default credentials are ```admin:gophish```. Once logged in, it's encouraged to change your password.
 
-#### Changing Your Password & Updating Settings
+### Changing Your Password & Updating Settings
 By clicking the "Settings" tab, you will navigate to the settings page. This page allows you to change your password, as well as update your API key.
 
 ![Gophish Settings Page](https://i.imgur.com/PWgXhEV.png)
