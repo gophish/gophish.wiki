@@ -1,7 +1,7 @@
-# Navigation
+# Contents
 
 ##### [License](https://github.com/gophish/gophish#license)
-##### [What is Gophish?](What-is-Gophish)
+##### [What is Gophish?](What-is-Gophish%3F)
 ##### [Installing Gophish](Installation)
 ##### [Getting Started](Getting-Started)
 ##### Documentation
