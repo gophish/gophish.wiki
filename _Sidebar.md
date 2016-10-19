@@ -13,7 +13,7 @@
 * [Campaigns](Campaigns)
 
 ##### Building Your First Campaign
-* [Introducing Morning Catch Corporation](Campaign-Introducing-Morning-Catch-Corporation)
+* [Introducing Morning Catch Corporation](Introducing-Morning-Catch-Corporation)
 * [Importing Groups](Importing-Groups)
 * [Creating the Template](Creating-the-Template)
 * [Creating the Landing Page](Creating-the-Landing-Page)
