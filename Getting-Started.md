@@ -11,3 +11,14 @@ gophish@gophish.dev:~/src/github.com/gophish/gophish$ ./gophish
  2016/01/10 23:13:42 gophish.go:49: Admin server started at http://127.0.0.1:3333
  2016/01/10 23:13:42 gophish.go:51: Phishing server started at http://0.0.0.0:80
 ```
+
+### Logging In
+
+After Gophish starts up, you can open a browser and navigate to `127.0.0.1:3333` to reach the login page.
+
+The default credentials are:
+
+Username: gophish
+Password: gophish
+
+![Login Screen](https://i.imgur.com/Yw63OGq.png)
