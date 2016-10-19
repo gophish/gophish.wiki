@@ -22,7 +22,7 @@ This user guide introduces Gophish and shows how to use the software, building a
 * [Sending Profiles](Sending-Profiles)
 * [Campaigns](Campaigns)
 
-##### Building Your First Campaign (Building-Your-First-Campaign)
+##### Building Your First Campaign
 * [Introducing Morning Catch Corporation](Campaign-Introducing-Morning-Catch-Corporation)
 * [Importing Groups](Importing-Groups)
 * [Creating the Template](Creating-the-Template)
