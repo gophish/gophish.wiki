@@ -10,7 +10,7 @@ This user guide introduces Gophish and shows how to use the software, building a
 
 #### Table of Contents
 
-##### [License](https://raw.githubusercontent.com/gophish/gophish/master/LICENSE)
+##### [License](https://github.com/gophish/gophish#license)
 ##### [What is Gophish?](What-is-Gophish)
 ##### [Installing Gophish](Installation)
 ##### [Getting Started](Getting-Started)
