@@ -34,3 +34,5 @@ This user guide introduces Gophish and shows how to use the software, building a
 ##### [Template Variables Reference](Template-Reference)
 
 ##### [Advanced Usage & API Documentation](API-Documentation)
+
+##### [FAQ](FAQ)
