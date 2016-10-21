@@ -25,3 +25,5 @@
 ##### [Template Variables Reference](Template-Reference)
 
 ##### [Advanced Usage & API Documentation](API-Documentation)
+
+##### [FAQ](FAQ)
