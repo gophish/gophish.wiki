@@ -18,7 +18,7 @@ After Gophish starts up, you can open a browser and navigate to `127.0.0.1:3333`
 
 The default credentials are:
 
-Username: gophish
+Username: admin
 
 Password: gophish
 
